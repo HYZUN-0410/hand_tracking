@@ -1,0 +1,16 @@
+{
+  "esp32_ip": "192.168.1.24",
+  "esp32_key": "123456",
+  "hold_time": 0.6,
+  "stable_frames": 8,
+  "cooldown": 1.0,
+  "camera_index": 0,
+  "timeout_http": 0.5,
+  "esp32_token": "super_secret_token",
+  "embed_threshold": 0.7,
+  "unlock_cooldown": 8.0,
+  "admin_password": "1",
+  "speed_min_distance": 20,
+  "speed_max_distance": 200,
+  "openai_api_key": ""
+}
